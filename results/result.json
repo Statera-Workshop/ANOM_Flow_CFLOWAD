@@ -1,0 +1,17 @@
+{
+ "name": "ua_cflow",
+ "group": "UNSUP_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.8951,
+ "chance": 0.5,
+ "first10_loss": -3.18008,
+ "last10_loss": -5.38909,
+ "gpu_h": 0.016,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 08:15",
+ "notes": "CFLOW-AD (Gudovskiy et al. 2022): per-layer (layer2, layer3) conditional normalizing flow on feature vectors, 8 affine coupling layers conditioned on a 64-d 2D positional encoding, NLL on 1024 random positions per batch; score = max over positions of the per-layer standardised NLL, summed; normal train 7433, test 6699 (4848 anomalies); steps 3000; seed 777"
+}
